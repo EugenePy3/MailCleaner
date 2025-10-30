@@ -1,0 +1,19 @@
+# Виртуальное окружение
+venv/
+
+# Кэш и байткод
+__pycache__/
+*.pyc
+.pytest_cache
+
+# Секреты и переменные окружения
+.env
+
+# IDE-файлы
+.vscode/
+.idea/
+
+# 📊 Временные и лог-файлы
+temp
+email_del.log
+screenshot_2025-10-29_19-04-06.png
